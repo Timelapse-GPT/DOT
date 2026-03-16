@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "بقالة",
+    "slug": "baqqala",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B8A3C"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.baqqala.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B8A3C"
+      },
+      "package": "com.baqqala.app",
+      "versionCode": 1
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "نحتاج موقعك لعرض أقرب البقالات إليك"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "baqqala-mvp"
+      }
+    }
+  }
+}
